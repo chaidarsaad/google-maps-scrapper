@@ -1,0 +1,10 @@
+{
+  "name": "chaidar/scrapping-gmaps",
+  "description": "Google Maps scraper with PHP + Selenium",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "php-webdriver/webdriver": "^1.15",
+    "phpoffice/phpspreadsheet": "^2.1"
+  }
+}
